@@ -1,2 +1,3 @@
 # patch notes
 - patch 1 — chameleon krypton — crypto ledger
+- patch 2 — chameleon krypton — crypto ledger
