@@ -32,3 +32,4 @@
 - patch 31 — chameleon krypton — crypto ledger
 - patch 32 — chameleon krypton — crypto ledger
 - patch 33 — chameleon krypton — crypto ledger
+- patch 34 — chameleon krypton — crypto ledger
